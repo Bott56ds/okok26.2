@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "bottclient",
+  "version": "0.4.0",
+  "name": "BOTT CLIENT",
+  "description": "A Donut SMP client by BottMC.",
+  "authors": ["BottMC_YT"],
+  "environment": "client",
+  "entrypoints": { "client": ["bottmc.BottClient"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
