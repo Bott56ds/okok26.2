@@ -19,7 +19,7 @@ public final class Modules {
         new Module("Armor", "HUD", 104, Modules::armor),
         new Module("Memory", "Performance", 118, mc -> { var r = Runtime.getRuntime(); return "RAM " + (r.totalMemory() - r.freeMemory()) / 1048576 + " / " + r.maxMemory() / 1048576 + " MB"; }),
         new Module("Keystrokes", "Combat", 132, mc -> "Keys " + key(mc.options.keyUp, "W") + key(mc.options.keyLeft, "A") + key(mc.options.keyDown, "S") + key(mc.options.keyRight, "D") + key(mc.options.keyJump, " SPACE")),
-        new Module("Session time", "HUD", 146, mc -> { long s = (System.currentTimeMillis() - START) / 1000; return String.format("Session %d:%02d:%02d", s / 3600, s / 60 % 60, s % 60); }),
+        new Module("Session time", "HUD", 146, mc -> { long s = (System.currentTimeMillis() - Modules.START) / 1000; return String.format("Session %d:%02d:%02d", s / 3600, s / 60 % 60, s % 60); }),
         new Module("Anchors", "Combat", 160, mc -> "Anchors " + count(mc, Items.RESPAWN_ANCHOR)),
         new Module("Glowstone", "Combat", 174, mc -> "Glowstone " + count(mc, Items.GLOWSTONE)),
         new Module("Potion effects", "HUD", 188, mc -> String.join(", ", mc.player.getActiveEffects().stream().map(e -> e.getEffect().value().getDisplayName().getString() + " " + e.getDuration() / 20 + "s").toList())),
